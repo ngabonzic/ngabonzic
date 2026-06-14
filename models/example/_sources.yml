@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+    -name: raw
+     schema: my_sampledbt
+     tables:
+         - name: costumerdata
+         - name: my_first_dbt_model
